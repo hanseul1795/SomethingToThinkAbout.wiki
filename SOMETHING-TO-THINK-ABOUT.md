@@ -22,3 +22,16 @@ A- 'inline method' reminds me of Schrödingers Katze(Schrödinger's cat). Cat in
 B- 'inline method' must be implemented in .h file(or .inl), because .h and .cpp files are compiled seperately. The implementation must be known by the compiler while compiling .h file to make it an inline method. 
   
 
+***
+
+3- BE YOURSELF, DO THE RIGHT THING
+
+Many (ancient) C++ programmers wanted make C++ 03 more like Java. Decided to make this feature and that, here and there... Compare C++ 11 from C++ 03, only stl containers have survived from C++ 03.
+It took 8 years to clear all the mistakes (that they've) made from C++ 03. 
+Moral of the story? 
+A- Don't compare yourself to other person.
+B- Don't try to be someone else.
+
+BE YOURSELF, DO THE RIGHT THING
+
+***
